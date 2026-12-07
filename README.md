@@ -13,12 +13,11 @@ Estou em busca de **estágio em Análise de Dados, BI ou Engenharia de Dados** (
 ## 📊 Projetos em destaque
 | Projeto | Pergunta e resultado | Stack |
 |---|---|---|
+| [Fundos Imobiliários: DY alto é bom investimento?](https://github.com/Vitor-neia/projeto-fiis-cvm) | Dividendo alto garante bom retorno? Não: 29 fundos pagaram 0,90% ao mês, mas perderam valor de cota (retorno mediano de -0,9%, contra +9,8% dos pagadores consistentes). | SQL · PostgreSQL · Power BI |
 | [Intrusão de Rede (Projeto Integrador II, Fatec)](https://github.com/Vitor-neia/analise-intrusao-rede) | O que diferencia um ataque do tráfego normal? Em 25.192 conexões, 3 de 12 combinações protocolo × flag concentram 85,4% dos ataques. | Python · SciPy · statsmodels |
 | [Vendas, Logística e Satisfação em E-commerce](https://github.com/Vitor-neia/sql-ecommerce-sales) | Quem gera a receita e o prazo afeta a satisfação? Eletrônicos e Roupas somam ~2/3 da receita; o prazo não explica a nota. | SQL · Power BI |
 | [Mercado Automotivo](https://github.com/Vitor-neia/sql-mercado-automotivo) | O que define o preço de um carro usado? Histórico de acidente reduz o preço em ~61% em média. | SQL · Power BI · DAX |
 | [Itaú vs CDI](https://github.com/Vitor-neia/itau-itub4-vs-cdi) | Investir no Itaú compensou frente à renda fixa? Sim, 138,0 contra 114,7 em base 100, com muito mais risco. | Python · Plotly · APIs |
-
-🚧 Em andamento: análise de 320 Fundos Imobiliários com dados públicos da CVM em PostgreSQL.
 
 Outros: [Bancos da B3](https://github.com/Vitor-neia/analise-bancos-b3) · [Copa do Mundo](https://github.com/Vitor-neia/Analise-Exploratoria-sobre-Edi-oes-de-Copas-do-Mundo) · [Bitcoin vs Ibovespa](https://github.com/Vitor-neia/bitcoin-vs-ibovespa)
 
