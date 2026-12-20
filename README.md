@@ -20,7 +20,7 @@ Busco **estágio em Análise de Dados, BI ou Engenharia de Dados**: remoto, híb
 | [Pipeline de preços de combustíveis da ANP](https://github.com/Vitor-neia/pipeline-precos-combustivel-anp) *(em construção)* | Ingestão com controle por hash, camada Silver em Parquet (117.220 linhas), 10 regras de qualidade e 10 testes. Camada Gold e carga analítica no PostgreSQL ainda pendentes. | Públicos reais (ANP) | Python · PostgreSQL · Parquet · pytest · Docker |
 | [Intrusão de Rede (Projeto Integrador II, Fatec)](https://github.com/Vitor-neia/analise-intrusao-rede) | O que diferencia um ataque do tráfego normal? Em 25.192 conexões, 3 de 12 combinações protocolo × flag concentram 85,4% dos ataques. Projeto em grupo; fiz a codificação da análise. | Pública (Kaggle, disponibilizada pelo professor) | Python · SciPy · statsmodels |
 | [Itaú vs CDI](https://github.com/Vitor-neia/itau-itub4-vs-cdi) | Investir no Itaú compensou frente à renda fixa? Sim, 138,0 contra 114,7 em base 100, com muito mais risco. | Públicos de mercado (yfinance e Banco Central) | Python · pandas · Plotly |
-| [Vendas de E-commerce em SQL](https://github.com/Vitor-neia/sql-ecommerce-sales) | Estudo de modelagem em estrela e consultas com JOINs, CTEs e funções de janela, com testes no GitHub Actions. | Sintéticos (Kaggle) | SQL · SQLite · Python · Power BI |
+| [Vendas de E-commerce em SQL](https://github.com/Vitor-neia/sql-ecommerce-sales) | Modelagem em estrela e consultas com JOINs, CTEs e funções de janela, com testes no GitHub Actions. | Sintéticos (Kaggle) | SQL · SQLite · Python · Power BI |
 
 Outros projetos: [Mercado Automotivo](https://github.com/Vitor-neia/sql-mercado-automotivo) (base sintética) · [Bancos da B3](https://github.com/Vitor-neia/analise-bancos-b3)
 
